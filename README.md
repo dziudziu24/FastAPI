@@ -19,8 +19,8 @@ Proste, minimalistyczne API stworzone w ramach nauki frameworka **FastAPI**. Pro
 2. Utwórz i aktywuj wirtualne środowisko:
    ```bash
    python -m venv .venv
-   # Windows:
-   .venv\Scripts\activate
+   # Windows PowerShell:
+   .\.venv\Scripts\Activate.ps1
    # Linux/macOS:
    source .venv/bin/activate
    ```
@@ -29,12 +29,14 @@ Proste, minimalistyczne API stworzone w ramach nauki frameworka **FastAPI**. Pro
    ```bash
    pip install -r requirements.txt
    ```
+   Folder `.venv` jest pomijany przez Git celowo. Jeśli go usuniesz, odtwórz
+   środowisko poleceniami z punktów 2–3.
 
 4. Uruchom serwer deweloperski:
    ```bash
    fastapi dev main.py
    ```
-   Interaktywna dokumentacja (Swagger UI) będzie dostępna pod adresem: `http://127.0.0`
+   Interaktywna dokumentacja (Swagger UI) będzie dostępna pod adresem: `http://127.0.0.1:8000/docs`
 
 ## Uruchamianie testów
 
